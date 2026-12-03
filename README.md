@@ -21,10 +21,6 @@
 </div>
 
 <div align="center">
-  <img src="./assets/gifs/gojo.gif" width="400" alt="Gojo Satoru in the snow" />
-</div>
-
-<div align="center">
 
 <h3>❄️ Languages &amp; AI</h3>
 
