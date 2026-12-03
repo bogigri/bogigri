@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./assets/avatar.png" width="160" alt="Kaneki Ken avatar" />
-</div>
+
 
 <h1 align="center">🩸 bogigri / ghoul developer 🩸</h1>
 
