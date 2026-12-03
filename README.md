@@ -49,8 +49,7 @@
 
 <h3>📊 Rc Cell Count</h3>
 
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bogigri&theme=tokyonight&bg_color=0D1117&title_color=E8113B&text_color=C9D1D9&icon_color=E8113B&border_color=0D1117" alt="GitHub stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bogigri&theme=tokyonight&bg_color=0D1117&title_color=E8113B&text_color=C9D1D9&icon_color=E8113B&border_color=0D1117" alt="Repositories per language" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bogigri&theme=tokyonight&bg_color=0D1117&title_color=E8113B&text_color=C9D1D9&icon_color=E8113B&border_color=0D1117" alt="GitHub stats" /> <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bogigri&theme=tokyonight&bg_color=0D1117&title_color=E8113B&text_color=C9D1D9&icon_color=E8113B&border_color=0D1117" alt="Repositories per language" />
 
 </div>
 
