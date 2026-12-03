@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-label="Kagune divider">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-label="Pastel sparkle divider">
   <defs>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#e8113b" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#e8113b" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#ff4560" stop-opacity="0.95"/>
-      <stop offset="82%" stop-color="#e8113b" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#e8113b" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FF7AC8" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FF7AC8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#B07CFF" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#5EE7FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#5EE7FF" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge>
         <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
@@ -16,58 +16,58 @@
     </filter>
   </defs>
 
-  <rect width="1200" height="80" fill="#0d0d12"/>
-  <rect y="79" width="1200" height="1" fill="#e8113b" opacity="0.15"/>
+  <line x1="0" y1="40" x2="1200" y2="40" stroke="url(#line)" stroke-width="1.6"/>
 
-  <g stroke="#e8113b" fill="none" stroke-linecap="round" opacity="0.22">
-    <path d="M0 58 C 90 58, 120 22, 210 22"/>
-    <path d="M1200 22 C 1110 22, 1080 58, 990 58"/>
+  <g filter="url(#glow)">
+    <g fill="#FF7AC8">
+      <path d="M120 32 L122 38 L128 40 L122 42 L120 48 L118 42 L112 40 L118 38 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="0s" repeatCount="indefinite"/>
+      </path>
+      <path d="M520 32 L522 38 L528 40 L522 42 L520 48 L518 42 L512 40 L518 38 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M920 32 L922 38 L928 40 L922 42 L920 48 L918 42 L912 40 L918 38 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="1.6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <g fill="#B07CFF">
+      <path d="M320 34 L322 38.5 L326.5 40 L322 41.5 L320 46 L318 41.5 L313.5 40 L318 38.5 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M720 30 L722.5 37 L729.5 40 L722.5 43 L720 50 L717.5 43 L710.5 40 L717.5 37 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="1.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1120 34 L1122 38.5 L1126.5 40 L1122 41.5 L1120 46 L1118 41.5 L1113.5 40 L1118 38.5 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <g fill="#5EE7FF">
+      <path d="M220 35 L221.5 38.5 L225 40 L221.5 41.5 L220 45 L218.5 41.5 L215 40 L218.5 38.5 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="0.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M620 32.5 L622 37.5 L627 40 L622 42.5 L620 47.5 L618 42.5 L613 40 L618 37.5 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="1s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1020 34 L1021.5 38.5 L1025 40 L1021.5 41.5 L1020 45 L1018.5 41.5 L1015 40 L1018.5 38.5 Z">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.6s" begin="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <g fill="#FFD166">
+      <circle cx="70" cy="40" r="3">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="420" cy="40" r="2.5">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="820" cy="40" r="2.5">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1140" cy="40" r="3">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" begin="2.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
   </g>
-
-  <line x1="0" y1="40" x2="1200" y2="40" stroke="url(#line)" stroke-width="1.5"/>
-
-  <g fill="#e8113b" filter="url(#glow)">
-    <rect x="118" y="36" width="8" height="8" transform="rotate(45 122 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="198" y="36" width="8" height="8" transform="rotate(45 202 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.2s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="278" y="36" width="8" height="8" transform="rotate(45 282 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="358" y="36" width="8" height="8" transform="rotate(45 362 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="438" y="36" width="8" height="8" transform="rotate(45 442 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="518" y="36" width="8" height="8" transform="rotate(45 522 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="598" y="36" width="8" height="8" transform="rotate(45 602 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="678" y="36" width="8" height="8" transform="rotate(45 682 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="758" y="36" width="8" height="8" transform="rotate(45 762 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="838" y="36" width="8" height="8" transform="rotate(45 842 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="918" y="36" width="8" height="8" transform="rotate(45 922 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="2s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="998" y="36" width="8" height="8" transform="rotate(45 1002 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="2.2s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="1078" y="36" width="8" height="8" transform="rotate(45 1082 40)">
-      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="2.4s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-
-  <text x="18" y="27" font-family="Consolas, monospace" font-size="9" letter-spacing="2" fill="#5b5f68">RC 1000</text>
-  <text x="1182" y="27" text-anchor="end" font-family="Consolas, monospace" font-size="9" letter-spacing="2" fill="#5b5f68">− 7</text>
 </svg>
