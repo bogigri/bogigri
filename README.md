@@ -31,10 +31,13 @@
 <h3>🩸 Languages &amp; AI</h3>
 
 <img src="https://skillicons.dev/icons?i=ts,go,rust,c,py,js,nodejs" height="48" alt="TypeScript, Go, Rust, C, Python, JavaScript and Node.js" />
-<img src="./assets/icons/cdm8.svg" height="48" alt="CdM-8 Assembler" />
 <img src="./assets/icons/deepseek.svg" height="48" alt="DeepSeek" />
 <img src="./assets/icons/anthropic.svg" height="48" alt="Claude by Anthropic" />
 <img src="./assets/icons/opencode.svg" height="48" alt="OpenCode" />
+
+<br/>
+
+<sub><b>CdM-8</b> assembler</sub>
 
 <h3>🛠️ Tools &amp; Frameworks</h3>
 
