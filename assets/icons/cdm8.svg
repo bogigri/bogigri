@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="CdM-8 Assembler">
+  <rect x="8" y="8" width="134" height="134" rx="26" fill="#121212" stroke="#e8113b" stroke-width="4"/>
+  <g stroke="#e8113b" stroke-width="4" stroke-linecap="round">
+    <path d="M55 8 v12 M75 8 v12 M95 8 v12"/>
+    <path d="M55 130 v12 M75 130 v12 M95 130 v12"/>
+    <path d="M8 55 h12 M8 75 h12 M8 95 h12"/>
+    <path d="M130 55 h12 M130 75 h12 M130 95 h12"/>
+  </g>
+  <rect x="39" y="39" width="72" height="72" rx="12" fill="#0d0d12" stroke="#e8113b" stroke-width="3"/>
+  <text x="75" y="76" text-anchor="middle" font-family="Consolas, monospace" font-size="23" font-weight="700" fill="#ffffff">CdM-8</text>
+  <text x="75" y="98" text-anchor="middle" font-family="Consolas, monospace" font-size="12" letter-spacing="3" fill="#e8113b">ASM</text>
+</svg>

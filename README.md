@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Kaneki Ken-inspired banner with a kakugan and the words Ghoul // Hardcore Developer" />
+  <img src="./assets/avatar.png" width="160" alt="Kaneki Ken avatar" />
 </div>
 
 <h1 align="center">🩸 bogigri / ghoul developer 🩸</h1>
@@ -30,7 +30,8 @@
 
 <h3>🩸 Languages &amp; AI</h3>
 
-<img src="https://skillicons.dev/icons?i=ts,go,rust,py,js,nodejs" height="48" alt="TypeScript, Go, Rust, Python, JavaScript and Node.js" />
+<img src="https://skillicons.dev/icons?i=ts,go,rust,c,py,js,nodejs" height="48" alt="TypeScript, Go, Rust, C, Python, JavaScript and Node.js" />
+<img src="./assets/icons/cdm8.svg" height="48" alt="CdM-8 Assembler" />
 <img src="./assets/icons/deepseek.svg" height="48" alt="DeepSeek" />
 <img src="./assets/icons/anthropic.svg" height="48" alt="Claude by Anthropic" />
 <img src="./assets/icons/opencode.svg" height="48" alt="OpenCode" />
