@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="./assets/avatar.png" width="150" alt="Anime avatar" />
-</div>
 
 <h1 align="center">bogigri · hardcore vibe coder</h1>
 
