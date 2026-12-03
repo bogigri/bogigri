@@ -14,6 +14,7 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-bogigri-0B1220?style=for-the-badge&logo=GitHub&logoColor=7DD3FC)](https://github.com/bogigri)
+![Followers](https://img.shields.io/github/followers/bogigri?style=for-the-badge&label=followers&color=7DD3FC&logo=github&logoColor=7DD3FC)
 ![Winter](https://img.shields.io/badge/winter%20arc-active-38BDF8?style=for-the-badge&logoColor=white)
 ![Gojo](https://img.shields.io/badge/Gojo-the%20strongest-A78BFA?style=for-the-badge&logoColor=white)
 ![Status](https://img.shields.io/badge/status-shipping-0EA5E9?style=for-the-badge&logoColor=white)
