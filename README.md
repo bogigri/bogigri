@@ -49,8 +49,8 @@
 
 <h3>📊 Rc Cell Count</h3>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bogigri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E8113B&icon_color=E8113B&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bogigri&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=E8113B&text_color=C9D1D9" alt="Top languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bogigri&theme=tokyonight&bg_color=0D1117&title_color=E8113B&text_color=C9D1D9&icon_color=E8113B&border_color=0D1117" alt="GitHub stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bogigri&theme=tokyonight&bg_color=0D1117&title_color=E8113B&text_color=C9D1D9&icon_color=E8113B&border_color=0D1117" alt="Repositories per language" />
 
 </div>
 
@@ -72,9 +72,9 @@ bogigri@anteiku:~$ ./deploy.sh --friday
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bogigri/bogigri/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bogigri/bogigri/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/bogigri/bogigri/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bogigri/bogigri/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bogigri/bogigri/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/bogigri/bogigri/output/snake-light.svg" width="100%" alt="Contribution snake" />
   </picture>
 </div>
 
