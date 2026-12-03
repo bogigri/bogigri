@@ -52,23 +52,15 @@
 
 </div>
 
-## ❄️ Infinity Terminal
+## ❄️ Contribution Snake
 
-```console
-bogigri@infinity:~$ whoami
-hardcore developer // winter arc
-
-bogigri@infinity:~$ status
-cursed energy : calm
-build         : clean
-playlist      : winter OST
-coffee        : hot
-
-bogigri@infinity:~$ git log --oneline -3
-6e1f2a9  feat: winter arc started
-c4d8b70  style: snow on everything
-a91e3f2  fix: it works, do not touch
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bogigri/bogigri/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bogigri/bogigri/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/bogigri/bogigri/output/snake-light.svg" width="100%" alt="Contribution snake" />
+  </picture>
+</div>
 
 > **"Nah, I'd ship it."**
 >
